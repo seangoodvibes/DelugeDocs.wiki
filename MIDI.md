@@ -4,7 +4,7 @@ notice the deluge sending out a lot of midi cc info unexpectedly when selecting 
 
 # Doubling of MIDI Output
 
-Q: So I am having a very weird bug - it is on 1.1 and 1.2 betas, where USB MIDI notes created from pressing the audition pad are doubled but ONLY FROM THE USB MIDI PORT. Regular DIN has normal behavior.
+Q: MACOS user. I am having a very weird bug - it is on 1.1 and 1.2 betas, where USB MIDI notes created from pressing the audition pad are doubled but ONLY FROM THE USB MIDI PORT. Regular DIN has normal behavior.
 
 it works fine on both DIN and USB on the final official firmware, so something added in Community Features seems to have messed something up - or I have a dumb setting enabled
 
