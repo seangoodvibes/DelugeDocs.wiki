@@ -2,7 +2,7 @@
 
 notice the deluge sending out a lot of midi cc info unexpectedly when selecting a clip, how to make it stop? Check whether midi follow feedback is disabled
 
-# Doubling of MIDI Output
+# Doubling of MIDI Output over USB
 
 Q: MACOS user. I am having a very weird bug - it is on 1.1 and 1.2 betas, where USB MIDI notes created from pressing the audition pad are doubled but ONLY FROM THE USB MIDI PORT. Regular DIN has normal behavior.
 
