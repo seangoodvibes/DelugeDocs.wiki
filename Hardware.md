@@ -4,7 +4,7 @@ Q: Is it possible(or will it be) to route only one track/synth/kit to the headph
 
 A: No it’s not possible. Main out and headphone out receive the same output
 
-# CPU
+# Upgrading
 
 Q: Is possible to upgrade the deluge cpu To an ARM Cortex-A12 or ARM Cortex-A17
 
