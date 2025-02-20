@@ -11,4 +11,4 @@ This page will keep track of our progress with copying the information from that
 - Page 36 (3.3 Switching the Metronome Off): copied. See: [Toggling the metronome](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/controls/buttons/#toggling-the-metronome)
 - Page 39 (3.3 Adjusting Swing): copied text. did not copy diagram yet. See: [Swing](https://seangoodvibes.github.io/DelugeDocs/documentation/song/song/#swing)
 - Page 40 (3.4 Recording Pattern Sequences): copied. See [Recording pattern sequences](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/sequencer-specifications/#recording-pattern-sequences)
-- Page 45 (3.5 Note Characteristics): copied. See [Note](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/)
+- Page 45 (3.5 Note Characteristics): copied text, not diagrams yet. See [Note](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/)
