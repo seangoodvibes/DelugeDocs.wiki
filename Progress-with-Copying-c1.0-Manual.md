@@ -18,3 +18,7 @@ This page will keep track of our progress with copying the information from that
 - Page 46 (3.5 Clearing clip notes). copied. See [Remove all notes](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#remove-all-notes)
 - Page 47 (3.5 Triplet view). **not copied.**
 - Page 48 (3.5 Editing Notes' Length). copied text, not diagram yet. See [Changing the length of recorded note's](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#changing-the-length-of-recorded-notes)
+- Page 49 (3.5 Adjusting a Clips Horizontal Note Event Position). copied. See [Adjusting the position of all notes in a clip horizontally](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#adjusting-the-position-of-all-notes-in-a-clip-horizontally)
+- Page 49 (3.5 Nudging Individual Notes Horizontally). copied. See [Nudging individual note horizontally](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#nudging-individual-note-horizontally)
+- Page 49 (3.5 Copying / Pasting Note Range). copied. See [Copy / Pasting Notes](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#copy-pasting-notes)
+- Page 50 (3.6 Note Scales). copied. See [Scales](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#scales)
