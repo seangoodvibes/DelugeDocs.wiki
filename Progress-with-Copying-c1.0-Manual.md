@@ -16,3 +16,5 @@ This page will keep track of our progress with copying the information from that
 - Page 46 (3.5 Changing the default recording quantization). copied. See [Changing the default recording quantization](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#changing-the-default-recording-quantization)
 - Page 46 (3.5 Quantizing / Humanizing Instrument Clip Rows). copied. See [Quantizing / Humanizing Instrument Clip Rows](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#quantizing-humanizing-instrument-clip-rows)
 - Page 46 (3.5 Clearing clip notes). copied. See [Remove all notes](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#remove-all-notes)
+- Page 47 (3.5 Triplet view). **not copied.**
+- Page 48 (3.5 Editing Notes' Length). copied text, not diagram yet. See [Changing the length of recorded note's](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#changing-the-length-of-recorded-notes)
