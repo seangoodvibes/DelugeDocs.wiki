@@ -23,3 +23,4 @@ This page will keep track of our progress with copying the information from that
 - Page 49 (3.5 Copying / Pasting Note Range). copied. See [Copy / Pasting Notes](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#copy-pasting-notes)
 - Page 50 (3.6 Note Scales). copied text, not diagrams yet. See [Scales](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/note/note/#scales)
 - Page 54 (3.7 Keyboard View & Chords). copied. See [Isomorphic](https://seangoodvibes.github.io/DelugeDocs/documentation/ui/views/clip/instrument-clip/melodic-instrument-clip/melodic-instrument-clip-keyboard/#isomorphic)
+- Page 58 (3.8 Navigating the Grid). copied text, not diagrams yet. See [Navigation](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/sequencer-specifications/#navigation)
