@@ -36,3 +36,4 @@ This page will keep track of our progress with copying the information from that
 - Page 163 (7.4 Working in Song Grid View). Copied most, but some sections missing. See [Session Grid View](https://seangoodvibes.github.io/DelugeDocs/documentation/ui/views/session/session-grid-view/)
 - Page 169 (7.5 Song View Settings). Copied. See [Default Behaviour](https://seangoodvibes.github.io/DelugeDocs/documentation/ui/views/session/session-grid-view/#default-behaviour)
 - Page 170 (7.6 Editing Clips in Song View). **Not copied**
+- Page 173 (7.7 Saving & Loading Songs). **Not copied**
