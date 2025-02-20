@@ -37,3 +37,4 @@ This page will keep track of our progress with copying the information from that
 - Page 169 (7.5 Song View Settings). Copied. See [Default Behaviour](https://seangoodvibes.github.io/DelugeDocs/documentation/ui/views/session/session-grid-view/#default-behaviour)
 - Page 170 (7.6 Editing Clips in Song View). **Not copied**
 - Page 173 (7.7 Saving & Loading Songs). **Not copied**
+- Page 177 (7.8 Collect Media function). **Not copied**
