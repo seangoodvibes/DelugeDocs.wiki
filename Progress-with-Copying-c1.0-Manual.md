@@ -29,3 +29,4 @@ This page will keep track of our progress with copying the information from that
 - Page 66 (3.11 Note Creativity: Probability & Iteration Dependence). **Not copied.** Page doesn't exist yet.
 - Page 70 (3.12 Parameter Automation Basics). **Not copied.** See [Automation](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/automation/)
 - Page 74 (3.13 Parameter Automation View). **Not copied.**
+- Page 80 (3.14 Euclidean Sequencing). **Not copied.**
