@@ -26,5 +26,5 @@ This page will keep track of our progress with copying the information from that
 - Page 58 (3.8 Navigating the Grid). copied text, not diagrams yet. See [Navigation](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/sequencer-specifications/#navigation)
 - Page 62 (3.9 Clip Length & Position). Copied text, not diagrams yet. See [Adjusting Clip Sequence Length](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/sequencer-specifications/#adjusting-clip-sequence-length)
 - Page 64 (3.10 Cross-Screen Editign). Copied text, not diagrams yet. See [Cross Screen Editing](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/sequencer-specifications/#cross-screen-editing)
-- Page 66 (3.11 Note Creativity: Probability & Iteration Dependence). **Not copied.**
+- Page 66 (3.11 Note Creativity: Probability & Iteration Dependence). **Not copied.** Page doesn't exist yet.
 - Page 70 (3.12 Parameter Automation Basics). **Not copied.** See [Automation](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/automation/)
