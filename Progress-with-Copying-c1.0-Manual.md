@@ -30,4 +30,4 @@ This page will keep track of our progress with copying the information from that
 - Page 70 (3.12 Parameter Automation Basics). **Not copied.** See [Automation](https://seangoodvibes.github.io/DelugeDocs/documentation/sequencer/automation/)
 - Page 74 (3.13 Parameter Automation View). **Not copied.**
 - Page 80 (3.14 Euclidean Sequencing). **Not copied.**
-- Page 84 (4.0 Synthesizer). **Not copied.** However, there is some content that has been created. See: [Subtractive](https://seangoodvibes.github.io/DelugeDocs/documentation/sound-engine/synth-engine/modes/subtractive/)
+- Page 84 (4.0 Synthesizer). **Not copied.** However, there is some content that has been created. See: [Subtractive](https://seangoodvibes.github.io/DelugeDocs/documentation/sound-engine/synth-engine/modes/subtractive/), [Basic Shapes](https://seangoodvibes.github.io/DelugeDocs/documentation/sound-engine/synth-engine/oscillator/types/basic-shapes/), [Wavetable](https://seangoodvibes.github.io/DelugeDocs/documentation/sound-engine/synth-engine/oscillator/types/wavetable/), [DX7](https://seangoodvibes.github.io/DelugeDocs/documentation/sound-engine/synth-engine/oscillator/types/dx7/)
