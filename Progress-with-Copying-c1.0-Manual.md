@@ -4,3 +4,4 @@ This page will keep track of our progress with copying the information from that
 
 - Page 12 (2.1 Factory Library): text copied. did not copy diagrams or tables. See: [Factory library](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/factory-library/)
 - Page 16 (2.2 Power Up): copied. See: [Power](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/power/)
+- Page 17 (2.3 General Operating Controls): copied. See: [Knobs](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/controls/knobs/) and [Buttons](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/controls/buttons/)
