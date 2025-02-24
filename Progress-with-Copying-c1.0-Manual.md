@@ -41,4 +41,4 @@ This page will keep track of our progress with copying the information from that
 - Page 180 (8.1 Typical Arranger Workflow). Copied. See [Arranger Mode](https://seangoodvibes.github.io/DelugeDocs/documentation/song/song-modes/arranger-mode)
 - Page 181 (8.x Rest of Arranger View). Copied. See [Arranger View](https://seangoodvibes.github.io/DelugeDocs/documentation/ui/views/arranger-view)
 - Page 314 (14.4 Deluge CPU performance). Copied. See [Performance](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/performance/)
-- Page 320 (14.8 Quick Reference Commands). Copying in progress. See [Shortcuts](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/shortcuts/)
+- Page 320 (14.8 Quick Reference Commands). Copied. See [Shortcuts](https://seangoodvibes.github.io/DelugeDocs/documentation/getting-started/device-overview/shortcuts/)
